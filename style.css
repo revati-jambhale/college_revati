@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Header */
+
+header {
+    background-color: #174a7e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #0d3155;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+
+/* Home */
+
+.home {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.home img {
+    width: 80%;
+    max-width: 900px;
+    height: 350px;
+    object-fit: cover;
+}
+
+.home h2 {
+    color: #174a7e;
+}
+
+/* Sections */
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+section h2 {
+    color: #174a7e;
+}
+
+/* Courses */
+
+.courses {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.course {
+    background-color: white;
+    width: 180px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px gray;
+}
+
+.course h3 {
+    color: #174a7e;
+}
+
+/* Contact */
+
+#contact {
+    background-color: #174a7e;
+    color: white;
+}
+
+#contact h2 {
+    color: white;
+}
+
+/* Footer */
+
+footer {
+    background-color: #0d3155;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
